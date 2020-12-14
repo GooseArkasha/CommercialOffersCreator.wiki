@@ -2,5 +2,6 @@
 
 
 ***
+* [Руководство пользователя](https://github.com/GooseArkasha/CommercialOffersCreator/wiki/Руководство-пользователя)
 
-
+* 
