@@ -4,4 +4,4 @@
 ***
 * [Руководство пользователя](https://github.com/GooseArkasha/CommercialOffersCreator/wiki/Руководство-пользователя)
 
-* 
+* [Документация для программистов](https://github.com/GooseArkasha/CommercialOffersCreator/wiki/Документация-для-программистов)
