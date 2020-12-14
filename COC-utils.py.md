@@ -7,6 +7,7 @@
 ## Классы:
 
 **ObjectsDetailMixin**
+
 `class ObjectsDetailMixin:
 
     model = None
@@ -27,6 +28,7 @@ _Методы класса:_
 ***
 
 **ObjectCreateMixin**
+
 `class ObjectCreateMixin:
 
     form_model = None
@@ -57,6 +59,7 @@ _Методы класса:_
 ***
 
 **ObjectUpdateMixin**
+
 `class ObjectUpdateMixin:
     model = None
     model_form = None
@@ -89,6 +92,7 @@ _Методы класса:_
 ***
 
 **ObjectDeleteMixin**
+
 `class ObjectDeleteMixin:
     model = None
     template = None
